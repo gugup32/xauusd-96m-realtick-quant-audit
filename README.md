@@ -102,4 +102,15 @@ If you want to skip weeks of MQL5 coding, real-tick debugging, and Binance data 
 
 ---
 
+## 6. Tested Broker Environment (96.7M Real-Tick Audit)
+
+All XAUUSD real-tick backtests (`$11/lot` RT stress test) and our live `$1,000` forward-test Demo run on **Exness MetaTrader 5 (Zero Account)**:
+- **Open Exness Zero Account (Web — All Countries):** https://one.toexness.com/a/oshd0naelx
+- **Mobile Sign-Up Link:** https://one.toexness.com/a/oshd0naelx?platform=mobile
+- **Partner Code:** `oshd0naelx`
+
+*(Partner disclosure: partner link at zero extra cost to you — spreads and commissions remain identical. Always forward-test on a Demo account first.)*
+
+---
+
 *Disclaimer: All code, backtests, and research in this repository are strictly for educational and quantitative research purposes — not financial advice. Past performance (including 96.7M real-tick and 4-year audits) does not guarantee future results. Always verify on a Demo account first.*
